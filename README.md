@@ -17,3 +17,8 @@
 - **Библиотеки:** `requests`, `pandas`, `streamlit`
 - **API:** Coinbase API, Telegram Bot API
 
+работа
+
+!(фото)[https://github.com/to0ken/priceTracerBot/blob/main/photo_2026-12-24_20-23-31.jpg]
+
+!(фото)[https://github.com/to0ken/priceTracerBot/blob/main/photo_2026-12-24_20-23-47.jpg]
