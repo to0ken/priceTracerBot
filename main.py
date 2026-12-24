@@ -10,8 +10,8 @@ CHECK_INTERVAL = 60  # Проверка цены каждые 60 секунд
 REPORT_INTERVAL = 10  # Отчет каждые 10 проверок (раз в 10 минут)
 CSV_FILE = "prices.csv"
 
-TELEGRAM_BOT_TOKEN = "9066461331:AAEW5oAnJcFjH7YrECs-yBIXjWW8HFZwSks"
-TELEGRAM_CHAT_ID = "6742001685"
+TELEGRAM_BOT_TOKEN = "9066400000:AAEW5oAnJcFjH7YrECs-yBIXjWW8HFyyyyy"
+TELEGRAM_CHAT_ID = "6742000000"
 
 
 # -----------------
