@@ -1,7 +1,7 @@
 import requests
 import time
 
-TOKEN = "9066461331:AAEW5oAnJcFjH7YrECs-yBIXjWW8HFZwSks"  # твой полный токен
+TOKEN = "9000000031:AAEW5oAnJcFjH7YrECs-yBIXjWW8HFZyyyy"  # твой полный токен
 url = f"https://api.telegram.org/bot{TOKEN}/getUpdates"
 
 print("⏳ Жду сообщение от тебя. Напиши СВОЕМУ боту /start прямо сейчас...")
